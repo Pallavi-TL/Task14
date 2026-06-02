@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: rgb(225, 42, 75);
+    background-color: rgb(177, 238, 142);
+    text-align: center;
+    font-style: italic;
+}
+
+p{
+    font-size: 1.5rem;
+    margin-top: 20px;
+}
